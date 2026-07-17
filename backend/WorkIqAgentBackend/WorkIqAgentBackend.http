@@ -1,0 +1,6 @@
+@WorkIqAgentBackend_HostAddress = http://localhost:5027
+
+GET {{WorkIqAgentBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

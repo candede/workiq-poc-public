@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/WorkIqAgentBackend.Tests/WorkIqAgentBackend.Tests.csproj" />
+    <Project Path="backend/WorkIqAgentBackend/WorkIqAgentBackend.csproj" />
+  </Folder>
+</Solution>
